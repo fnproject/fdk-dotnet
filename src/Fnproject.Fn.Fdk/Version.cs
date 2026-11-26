@@ -2,7 +2,7 @@ namespace Fnproject.Fn.Fdk
 {
     sealed class Version
     {
-        private static readonly string version = "1.0.68";
+        private static readonly string version = "1.0.70";
 
         private Version() { }
 
